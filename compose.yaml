@@ -174,7 +174,7 @@ services:
       - ch-s2r2-data:/var/lib/clickhouse
 
   postgres:
-    image: postgres:18
+    image: postgres:19
     restart: unless-stopped
     environment:
       POSTGRES_DB: bank
